@@ -179,7 +179,7 @@ export function AboutSection() {
                 ? undefined
                 : { x: card1X, opacity: card1Opacity }
             }
-            className="relative z-20 flex min-h-[220px] w-full flex-shrink-0 flex-col justify-center rounded-2xl bg-[#14382A] px-6 py-8 will-change-transform select-none md:min-h-[320px] md:w-[520px] md:rounded-l-none md:rounded-r-full md:py-14 md:pr-24 md:pl-14 lg:w-[570px] lg:pl-16 xl:w-[600px]"
+            className="relative z-20 flex min-h-[210px] w-full flex-shrink-0 flex-col justify-center rounded-2xl bg-[#14382A] px-6 py-7 will-change-transform select-none sm:px-8 sm:py-8 md:min-h-[320px] md:w-[460px] md:rounded-l-none md:rounded-r-full md:py-14 md:pr-20 md:pl-12 lg:w-[540px] lg:pl-16 xl:w-[590px]"
           >
             <h3 className="font-cursive mb-2.5 text-2xl leading-snug font-bold tracking-wide text-white italic sm:text-3xl md:text-[42px] lg:text-[46px]">
               Career Objective
@@ -199,7 +199,7 @@ export function AboutSection() {
                     "--slide-x": card2Translate,
                   } as unknown as MotionStyle)
             }
-            className="relative z-10 flex min-h-[220px] w-full flex-shrink-0 flex-col justify-center rounded-2xl bg-white px-6 py-8 will-change-transform select-none md:-ml-56 md:min-h-[320px] md:w-[760px] md:rounded-l-none md:rounded-r-full md:py-14 md:pr-16 md:pl-68 md:[transform:translate3d(var(--slide-x),0,0)] lg:-ml-68 lg:w-[880px] lg:pl-80 xl:w-[960px]"
+            className="relative z-10 flex min-h-[210px] w-full flex-shrink-0 flex-col justify-center rounded-2xl bg-white px-6 py-7 will-change-transform select-none sm:px-8 sm:py-8 md:-ml-52 md:min-h-[320px] md:w-[660px] md:rounded-l-none md:rounded-r-full md:py-14 md:pr-14 md:pl-64 md:[transform:translate3d(var(--slide-x),0,0)] lg:-ml-64 lg:w-[780px] lg:pl-76 xl:w-[880px]"
           >
             <h3 className="font-cursive mb-2.5 text-2xl leading-snug font-bold tracking-wide text-[#121215] italic sm:text-3xl md:text-[42px] lg:text-[46px]">
               Technical Execution

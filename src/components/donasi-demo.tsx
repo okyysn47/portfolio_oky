@@ -203,7 +203,7 @@ export function DonasiDemo() {
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-1.5">
+          <div className="grid w-full grid-cols-2 gap-1.5 sm:flex sm:w-auto sm:flex-wrap">
             {[
               { id: "beranda" as const, label: "Beranda", icon: Home },
               { id: "zakat" as const, label: "Kalkulator Zakat", icon: Calculator },

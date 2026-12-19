@@ -61,7 +61,7 @@ export function HeroSection() {
       id="hero"
       onMouseMove={handleSectionMouseMove}
       onMouseLeave={handleSectionMouseLeave}
-      className="relative flex h-screen min-h-[620px] flex-col justify-between overflow-hidden bg-[#111111]"
+      className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-[#111111] md:h-screen md:min-h-[640px]"
     >
       {/* Vignette radial overlay matching reference */}
       <div
@@ -125,13 +125,13 @@ export function HeroSection() {
       </motion.div>
 
       {/* Giant centered TextPressure wordmark: OKY + horizontal tracked tagline */}
-      <div className="pointer-events-none absolute top-[43%] left-1/2 z-[15] flex w-full -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center px-4 select-none sm:top-[44%]">
-        <div className="relative flex h-[120px] w-full max-w-[92vw] scale-y-[1.12] transform-gpu items-center justify-center drop-shadow-[0_0_35px_rgba(20,56,42,0.4)] sm:h-[175px] sm:max-w-[700px] sm:scale-y-[1.15] md:h-[220px] md:max-w-[850px]">
-          <TextPressure text="OKY" textColor="#D1D9B8" />
+      <div className="pointer-events-none absolute top-[40%] left-1/2 z-[15] flex w-full -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center px-5 select-none sm:top-[44%]">
+        <div className="relative flex h-[110px] w-full max-w-[90vw] scale-y-[1.12] transform-gpu items-center justify-center drop-shadow-[0_0_35px_rgba(20,56,42,0.4)] sm:h-[175px] sm:max-w-[700px] sm:scale-y-[1.15] md:h-[220px] md:max-w-[850px]">
+          <TextPressure text="OKY" textColor="#D1D9B8" minFontSize={82} />
         </div>
 
         {/* Tracked horizontal tagline cutting across center like video reference */}
-        <p className="pointer-events-none absolute top-1/2 left-1/2 z-20 w-full -translate-x-1/2 -translate-y-1/2 text-center font-mono text-[9px] font-semibold tracking-[0.38em] text-[#3d8b6b] uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] sm:text-[11px] sm:tracking-[0.45em]">
+        <p className="pointer-events-none absolute top-1/2 left-1/2 z-20 w-full -translate-x-1/2 -translate-y-1/2 px-2 text-center font-mono text-[8.5px] font-semibold tracking-[0.2em] whitespace-nowrap text-[#3d8b6b] uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] sm:text-[11px] sm:tracking-[0.42em]">
           Sistem Informasi · Web &amp; Data Solutions
         </p>
       </div>
@@ -141,7 +141,7 @@ export function HeroSection() {
         initial={prefersReduced ? false : { opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-        className="relative z-20 mt-auto flex w-full flex-col items-start justify-between gap-6 px-6 pb-8 sm:px-10 sm:pb-10 md:flex-row md:items-end md:px-14 lg:px-20"
+        className="relative z-20 mt-auto flex w-full flex-col items-start justify-between gap-5 px-5 pb-7 sm:gap-6 sm:px-10 sm:pb-10 md:flex-row md:items-end md:px-14 lg:px-20"
       >
         <p className="max-w-md text-sm leading-relaxed text-[#D1D9B8]/80 sm:text-base">
           Sarjana Sistem Informasi membangun aplikasi web, pengelolaan database,

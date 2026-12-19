@@ -39,7 +39,7 @@ export function PhilosophySection() {
             ? { width: "100%", height: "100vh", borderRadius: 0 }
             : { width, height, borderRadius }
         }
-        className="relative flex max-w-full items-center justify-center overflow-hidden border border-white/10 bg-[#050505] shadow-[0_20px_60px_rgba(0,0,0,0.85)]"
+        className="relative flex min-w-[88vw] max-w-full items-center justify-center overflow-hidden border border-white/10 bg-[#050505] shadow-[0_20px_60px_rgba(0,0,0,0.85)] md:min-w-0"
       >
         {/* Background illustration uploaded by user */}
         <Image
