@@ -1,26 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Josefin+Sans:wght@100;200;300;400;600;700&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-void: #050505;
+  --color-obsidian: #0a0a0b;
+  --color-iron: #2a2a2e;
+  --color-ash: #8a8a8d;
+  --color-silver: #b0b0b3;
+  --color-cloud: #e8e8ea;
+  --color-ember: #14382a;
+  --color-ember-bright: #1c4d3a;
+  --color-cream: #d1d9b8;
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-josefin: "Josefin Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-cursive: "Dancing Script", cursive;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --void: #050505;
+  --obsidian: #0a0a0b;
+  --iron: #2a2a2e;
+  --ash: #8a8a8d;
+  --silver: #b0b0b3;
+  --cloud: #e8e8ea;
+  --ember: #14382a;
+  --ember-dim: #0d271d;
+  --ember-bright: #1c4d3a;
+  --container-max: 1400px;
+  --container-padding: clamp(16px, 4vw, 80px);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--void);
+  color: var(--cloud);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--void);
+  color: var(--cloud);
+  font-family: var(--font-sans);
+}
+
+.bg-void {
+  background-color: var(--void);
+}
+
+.text-cloud {
+  color: var(--cloud);
+}
+
+.text-ash {
+  color: var(--ash);
+}
+
+.text-silver {
+  color: var(--silver);
+}
+
+.text-ember {
+  color: #3d8b6b;
+}
+
+.bg-ember {
+  background-color: var(--ember);
+}
+
+.via-iron {
+  --tw-gradient-via: var(--iron);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-josefin {
+  font-family: var(--font-josefin);
+}
+
+.font-cursive {
+  font-family: var(--font-cursive);
+}
+
+.font-flex {
+  font-family: "Roboto Flex", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+.section-container {
+  max-width: var(--container-max);
+  padding: 0 var(--container-padding);
+  margin: 0 auto;
+}
+
+.glass-card {
+  background: rgba(20, 20, 22, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(2deg);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::selection {
+  background-color: #14382a;
+  color: #d1d9b8;
 }
