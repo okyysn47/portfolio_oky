@@ -155,7 +155,7 @@ export default function ProjectsPage() {
                     className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-[#e8e6d9] transition-colors hover:border-[#2a7d5c] hover:bg-[#14382a]/60"
                   >
                     <span>
-                      {project.doi ? `DOI: ${project.doi}` : "Kunjungi Website"}
+                      {project.doi ? `DOI: ${project.doi}` : "Lihat di GitHub"}
                     </span>
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </a>

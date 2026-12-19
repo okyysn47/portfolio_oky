@@ -101,7 +101,7 @@ export const projects: ProjectItem[] = [
       "Melakukan observasi, pengumpulan kebutuhan, perancangan, implementasi, pengujian, dan pemeliharaan sistem dengan pendekatan SDLC Waterfall.",
     ],
     tags: ["Laravel", "MySQL", "RBAC", "Black Box Testing", "SDLC Waterfall"],
-    href: "https://donasi-online-okiksn.vercel.app",
+    href: "https://github.com/okyysn47/DonasiOnline",
   },
   {
     slug: "web-based-inventory-indofarma",

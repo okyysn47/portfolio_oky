@@ -112,12 +112,12 @@ export function ProjectsSection() {
             </div>
 
             <a
-              href="https://donasi-online-okiksn.vercel.app"
+              href="https://github.com/okyysn47/DonasiOnline"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-full border border-[#3d8b6b]/40 bg-[#14382A]/60 px-3.5 py-1.5 text-xs font-medium text-[#D1D9B8] transition-colors hover:border-[#3d8b6b] hover:bg-[#14382A]"
             >
-              <span>Kunjungi Website</span>
+              <span>Lihat di GitHub</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
           </div>
@@ -249,7 +249,7 @@ export function ProjectsSection() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:text-white"
                   >
-                    <span>{proj.doi ? "DOI" : "Live Demo"}</span>
+                    <span>{proj.doi ? "DOI" : "GitHub"}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </a>
                 ) : (

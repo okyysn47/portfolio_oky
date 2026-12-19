@@ -114,7 +114,7 @@ export function ExperienceSection() {
                       rel="noopener noreferrer"
                       className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:underline"
                     >
-                      <span>{project.doi ? `DOI: ${project.doi}` : "Live Demo"}</span>
+                      <span>{project.doi ? `DOI: ${project.doi}` : "GitHub"}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   )}
