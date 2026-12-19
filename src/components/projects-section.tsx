@@ -111,15 +111,13 @@ export function ProjectsSection() {
               </span>
             </div>
 
-            <a
-              href="https://github.com/okyysn47/DonasiOnline"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/demo/donasi-masjid"
               className="inline-flex items-center gap-1.5 rounded-full border border-[#3d8b6b]/40 bg-[#14382A]/60 px-3.5 py-1.5 text-xs font-medium text-[#D1D9B8] transition-colors hover:border-[#3d8b6b] hover:bg-[#14382A]"
             >
-              <span>Lihat di GitHub</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
+              <span>Buka Live Demo</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
 
           <div className="relative mx-auto h-[260px] w-full max-w-[1020px] overflow-hidden rounded-2xl border border-white/15 bg-black shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)] select-none sm:h-[420px] lg:h-[580px]">
@@ -243,15 +241,25 @@ export function ProjectsSection() {
                   ))}
                 </div>
                 {proj.href ? (
-                  <a
-                    href={proj.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:text-white"
-                  >
-                    <span>{proj.doi ? "DOI" : "GitHub"}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
+                  proj.href.startsWith("/") ? (
+                    <Link
+                      href={proj.href}
+                      className="inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:text-white"
+                    >
+                      <span>Live Demo</span>
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  ) : (
+                    <a
+                      href={proj.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:text-white"
+                    >
+                      <span>{proj.doi ? "DOI" : "Buka"}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  )
                 ) : (
                   <Link
                     href="/projects"

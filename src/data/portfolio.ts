@@ -9,6 +9,7 @@ export interface ProjectItem {
   tags: string[];
   doi?: string;
   href?: string;
+  repoUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -101,7 +102,8 @@ export const projects: ProjectItem[] = [
       "Melakukan observasi, pengumpulan kebutuhan, perancangan, implementasi, pengujian, dan pemeliharaan sistem dengan pendekatan SDLC Waterfall.",
     ],
     tags: ["Laravel", "MySQL", "RBAC", "Black Box Testing", "SDLC Waterfall"],
-    href: "https://github.com/okyysn47/DonasiOnline",
+    href: "/demo/donasi-masjid",
+    repoUrl: "https://github.com/okyysn47/DonasiOnline",
   },
   {
     slug: "web-based-inventory-indofarma",

@@ -2,8 +2,9 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, CheckCircle2, Layers } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CheckCircle2, Layers } from "lucide-react";
 import { FadeIn } from "@/components/motion";
 import { projects } from "@/data/portfolio";
 import donasiHome from "@/assets/donasi-home.png";
@@ -99,11 +100,9 @@ export default function ProjectsPage() {
                 {project.subtitle}
               </p>
 
-              {project.slug === "sistem-informasi-masjid-an-nur" && (
-                <a
+              {project.slug === "sistem-informasi-masjid-an-nur" && project.href && (
+                <Link
                   href={project.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="group relative mt-4 block aspect-[16/10] w-full overflow-hidden rounded-xl border border-white/10 bg-black transition-colors hover:border-[#3d8b6b]/60"
                 >
                   <Image
@@ -114,7 +113,7 @@ export default function ProjectsPage() {
                     placeholder="blur"
                     className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
                   />
-                </a>
+                </Link>
               )}
 
               <p className="mt-3 text-sm leading-relaxed text-zinc-300">
@@ -147,19 +146,43 @@ export default function ProjectsPage() {
                   ))}
                 </div>
 
-                {project.href && (
-                  <a
-                    href={project.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-[#e8e6d9] transition-colors hover:border-[#2a7d5c] hover:bg-[#14382a]/60"
-                  >
-                    <span>
-                      {project.doi ? `DOI: ${project.doi}` : "Lihat di GitHub"}
-                    </span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
-                )}
+                <div className="flex flex-wrap items-center gap-2">
+                  {project.repoUrl && (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-[#e8e6d9] transition-colors hover:border-[#2a7d5c] hover:bg-[#14382a]/60"
+                    >
+                      <span>GitHub</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  )}
+
+                  {project.href && (
+                    project.href.startsWith("/") ? (
+                      <Link
+                        href={project.href}
+                        className="inline-flex items-center gap-1.5 rounded-full bg-[#14382a] px-4 py-1.5 text-xs font-medium text-[#D1D9B8] transition-colors hover:bg-[#1c4d3a]"
+                      >
+                        <span>Live Demo</span>
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </Link>
+                    ) : (
+                      <a
+                        href={project.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-[#e8e6d9] transition-colors hover:border-[#2a7d5c] hover:bg-[#14382a]/60"
+                      >
+                        <span>
+                          {project.doi ? `DOI: ${project.doi}` : "Kunjungi Website"}
+                        </span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </a>
+                    )
+                  )}
+                </div>
               </div>
             </motion.article>
           ))}

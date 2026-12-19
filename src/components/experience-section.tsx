@@ -108,15 +108,25 @@ export function ExperienceSection() {
                     </span>
                   ))}
                   {project.href && (
-                    <a
-                      href={project.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:underline"
-                    >
-                      <span>{project.doi ? `DOI: ${project.doi}` : "GitHub"}</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </a>
+                    project.href.startsWith("/") ? (
+                      <Link
+                        href={project.href}
+                        className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:underline"
+                      >
+                        <span>Live Demo</span>
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </Link>
+                    ) : (
+                      <a
+                        href={project.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-[#D1D9B8] hover:underline"
+                      >
+                        <span>{project.doi ? `DOI: ${project.doi}` : "Buka"}</span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </a>
+                    )
                   )}
                 </div>
               </div>
